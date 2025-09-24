@@ -1,0 +1,113 @@
+commit fdbcc81c1ce88a0118f3aee766dbca2846c728a7 (HEAD -> master)
+Author: eemeli3 <sampo.koivu@gmail.com>
+Date:   Wed Sep 24 17:02:59 2025 +0300
+
+    muutoksia
+
+ tiedostoja/file2             | 0
+ tiedostoja/{file1 => file22} | 0
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 78db6b9385096f0960d50fd04304931a1141d425
+Author: eemeli3 <sampo.koivu@gmail.com>
+Date:   Wed Sep 24 16:50:31 2025 +0300
+
+    uusia tiedostoja
+
+ tiedostoja/file1 | 0
+ tiedostoja/file2 | 0
+ tiedostoja/file3 | 0
+ 3 files changed, 0 insertions(+), 0 deletions(-)
+
+commit f26ce00dcea0f0a7860e319dc32c4dc912d77c78
+Author: eemeli3 <sampo.koivu@gmail.com>
+Date:   Wed Sep 24 16:39:57 2025 +0300
+
+    muutettu
+
+ eka.txt    | 6 +-----
+ kolmas.txt | 2 +-
+ 2 files changed, 2 insertions(+), 6 deletions(-)
+
+commit a49e97a932f4871e249e58bea9acfd66391ce4bf
+Author: eemeli3 <sampo.koivu@gmail.com>
+Date:   Wed Sep 24 16:37:03 2025 +0300
+
+    muutettu nimi
+
+ tiedosto.txt => eka.txt | 0
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 2a2d70f66a1b0245fbcc9ae1a9cb4b6802809aca
+Author: eemeli3 <sampo.koivu@gmail.com>
+Date:   Wed Sep 24 16:31:35 2025 +0300
+
+    poistettu toinen
+
+ toinen.txt | 1 -
+ 1 file changed, 1 deletion(-)
+
+commit 3e9d9697b115438c387a3bf7ce8ad6ec9b08bf8a
+Author: eemeli3 <sampo.koivu@gmail.com>
+Date:   Wed Sep 24 16:27:17 2025 +0300
+
+    muutetttu tekstiä
+
+ tiedosto.txt | 6 +++++-
+ 1 file changed, 5 insertions(+), 1 deletion(-)
+
+commit cd922331ab3be1c7c1667d0228cdef2b4eab2ff5
+Author: eemeli3 <sampo.koivu@gmail.com>
+Date:   Wed Sep 24 16:25:22 2025 +0300
+
+    lisätty tekstiä
+
+ tiedosto.txt | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 3a39bf6b9b7fc14ba73e2417e5758268f5b9fa9e
+Author: eemeli3 <sampo.koivu@gmail.com>
+Date:   Tue Sep 23 20:21:28 2025 +0300
+
+    tein hakemiston ja tiedoston
+
+ "stuff/nelj\303\244s.txt" | 0
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 58bc3f1c09edc936c8c3646d556ffbcd9869e45a
+Author: eemeli3 <sampo.koivu@gmail.com>
+Date:   Tue Sep 23 20:19:01 2025 +0300
+
+    muutettu kolmas.txt ja toinen.txt
+
+ kolmas.txt | 1 +
+ toinen.txt | 1 +
+ 2 files changed, 2 insertions(+)
+
+commit 1d228645ac265f22ba6502edebd4e3cc88bd15cd
+Author: eemeli3 <sampo.koivu@gmail.com>
+Date:   Tue Sep 23 20:16:46 2025 +0300
+
+    lisää kolmas.txt
+
+ kolmas.txt | 0
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit a10577bd37c2085430d77a17c2b7b1f37137df60
+Author: eemeli3 <sampo.koivu@gmail.com>
+Date:   Tue Sep 23 20:12:37 2025 +0300
+
+    muutos ja lisäys
+
+ tiedosto.txt | 1 +
+ toinen.txt   | 0
+ 2 files changed, 1 insertion(+)
+
+commit f19c65cd19dbd7e346e9c757aa6b92b1465d704b
+Author: eemeli3 <sampo.koivu@gmail.com>
+Date:   Tue Sep 23 20:04:34 2025 +0300
+
+    tiedosto.txt luotu
+
+ tiedosto.txt | 0
+ 1 file changed, 0 insertions(+), 0 deletions(-)
